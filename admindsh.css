@@ -1,0 +1,175 @@
+body{
+font-family: Arial;
+background-color: rgb(218, 247, 231);
+margin: 0;
+
+}
+
+
+.header{
+display:flex;
+flex-direction:row;
+ align-items: center;
+ column-gap: 20px;
+ background-color: white;
+ margin-left: 190px;
+ padding-left: 30px;
+ font-size: 30px; 
+justify-content: space-between;
+}
+
+ 
+
+ 
+.firstinput{
+padding: 5px;
+font-size: 10px;
+margin: 5px;
+ }
+
+
+
+
+.navbar{
+display: grid;
+width: 180px;
+background-color: white;
+height: 100vh;
+padding-left: 15px;
+position: fixed;
+top: 0px;
+left: 0;
+bottom: 0;
+height: 500x;
+
+}
+
+.bar button {
+width: 150px;
+height: 40px;
+margin-top: 10px;
+background-color: rgb(37, 104, 37);
+color: white;
+border-style: none;
+ cursor: pointer;
+ font-weight: bold;
+ }
+ button:hover{
+    background-color: rgb(169, 221, 169);
+    transition: 1s;
+ }
+
+ #logout{
+    margin-top: 80px; 
+    background-color: rgb(80, 161, 80);
+     font-weight: bold;
+ }
+ #logout:hover{
+    background-color: green;
+     transition: 1s;
+ }
+
+ .main{
+background-color: white;
+display: grid;
+grid-template-columns:1fr 1fr 1fr ;
+ justify-content: space-between;
+margin-left: 190px;
+padding: 20px;
+align-items: center;
+grid-column: auto;
+ }
+
+.mainlist{
+background-color: green;
+color: white;
+  
+text-align: center;
+margin-right: 10px;
+padding: 30px;
+height: 15vh;
+ font-size: 30px;
+}
+.mainlist img{
+    margin-top: 10px;
+    background-color:transparent;
+    width: 50px;
+    height: 50px;
+    padding: 10px;  
+}
+
+.mainlist button{
+    background-color: green;
+    color: white;
+    border-style: none;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+}
+.teacherHead{
+ display: flex; 
+ margin-left: 200px;
+display: grid;
+grid-template-columns: 1fr 1fr;
+ font-size: 20px;
+ justify-content: space-between;
+ 
+padding: 20px;
+align-items: center;
+margin-left: 10px;
+}
+
+.teacherHead p,   .teacherHead button {
+background-color: white;
+color: green;
+padding: 20px;
+border-radius: 10px;
+font-size: 20px;
+font-weight: bold;
+ margin-left: 200px;
+ text-align: center;
+}
+
+ .teacherHead button{
+border-style: none;
+ cursor: pointer;
+
+ }
+.teacherHead button:hover{
+  background-color: rgb(115, 175, 115);
+     transition: 1s;
+   color: white;
+}
+
+table, th, td {
+
+    
+background-color: white;
+  margin-left: 200px;
+  color: green;
+  font-size: 20px;
+  height: 30px;
+  max-width:100%;
+  padding: 5px;
+  font-weight: bold;
+}
+ 
+table th{
+background-color: rgb(182, 176, 176);
+ 
+}
+
+
+
+table button{
+width: 100px;
+height: 60px;
+background-color: white;
+cursor: pointer;
+color: green;
+border-style: none;
+
+}
+
+
+ 

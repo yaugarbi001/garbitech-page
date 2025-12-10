@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin-nurul</title>
+    <link rel="stylesheet" href="admindsh.css">
+    <style>
+
+</style>
+</head>
+<body>
+    <header class="header">
+        <div class="header1">
+        <h4>Hello, School Admin  <img src="icons/hello.png" width="20px" alt="">    </h4> 
+         </div>
+    
+         <div>
+         <input type="search" value="search">
+        </div>
+        <div>
+            <img src="" alt="">
+        </div>
+       
+      
+
+    </header>
+
+    
+    <section  class="main">
+        <div class="mainlist">
+             <img src="icons/student.png" alt="" width="20px">
+             <button>Total Students (100)</button>
+           
+        </div>
+        <div  class="mainlist">
+            <img src="icons/teacher.png" alt=""  width="20px">
+             <button>Total Teachers (30)</button>
+            
+        </div>
+        <div  class="mainlist">
+             <img src="icons/books.png" alt=""  width="20px">
+             <button>Subjects offered ( )</button>
+           
+        </div>
+    </section>
+
+
+    <nav class="navbar"> 
+        <div class="bar">
+        <img src="images/schoollogo.jpg" alt="" srcset="" width="100px">
+     <button>Dashboad</button> 
+     <button onclick="showSection('teachers')"  >Teachers</button>
+      <button onclick="showSection('students')"  >Students</button> 
+     <button onclick="showSection('results')" >Teamly Result</button>
+     <button  onclick="showSection('fees')" >School fees</button> 
+     <button  id="logout" >Logout</button>
+     </div>
+
+    </nav>
+<main class="main-content" id="main-content">
+
+<div class="teacherHead">
+<div>
+<p>Teachers</p>
+</div>
+ <div>  
+<button>Add Teachers</button>
+</div>
+</div>
+
+<table>
+  <tr>
+   <th>Teacher name</th>
+    <th>Teachers ID</th>
+    <th>Teachers Phone.</th>
+    <th>Subjects</th>
+    <th>Classes</th>
+    <th>Edit</th>
+    <th>Delete</th>
+    
+  </tr>
+
+
+  <tr>
+    <td>1. Ahmed Isah </td>
+    <td>NRISLM001</td>
+    <td>07036129678</td>
+     <td>Biology/Bsci</td>
+        <td>SS1/JSS1</td>
+    <td><button><img src="icons/edit.png" width="20px" alt=""></button></td>
+
+    <td><button><img src="icons/delete.png" width="20px" alt=""></button></td>
+  
+   
+</table>
+    <div>
+ 
+ 
+
+
+    </div>
+
+
+
+</main>
+
+
+<script src="js/admin-dash.js"></script>
+</body>
+</html>
